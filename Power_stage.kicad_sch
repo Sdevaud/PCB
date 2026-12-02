@@ -1109,40 +1109,60 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Bridged"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "LMR36506R5RPER_1"
 			(pin_names
-				(offset 0)
-				(hide yes)
+				(offset 0.254)
 			)
 			(exclude_from_sim no)
-			(in_bom no)
+			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
+			(property "Reference" "U6"
+				(at 22.86 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
 				)
 			)
-			(property "Value" "SolderJumper_2_Bridged"
-				(at 0 -2.54 0)
+			(property "Value" "LMR36506R5RPER"
+				(at 22.86 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Library:CONV_LMR36503MSC5RPERQ1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/lmr36506"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1153,29 +1173,17 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
-				(at 0 -6.35 0)
+			(property "ki_locked" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
+			(property "ki_keywords" "LMR36506R5RPER"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1186,7 +1194,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SolderJumper*Bridged*"
+			(property "ki_fp_filters" "RPE0009A-MFG"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1197,72 +1205,133 @@
 					)
 				)
 			)
-			(symbol "SolderJumper_2_Bridged_0_1"
-				(rectangle
-					(start -0.508 0.508)
-					(end 0.508 -0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
+			(symbol "LMR36506R5RPER_1_0_1"
 				(polyline
 					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
+						(xy 5.08 5.08) (xy 5.08 -25.4)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.2032)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
 				(polyline
 					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
+						(xy 5.08 -25.4) (xy 40.64 -25.4)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.2032)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 40.64 5.08) (xy 5.08 5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 40.64 -25.4) (xy 40.64 5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin open_collector line
+					(at 45.72 2.54 180)
+					(length 5.08)
+					(name "PGOOD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 0 0)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 45.72 0 180)
+					(length 5.08)
+					(name "BOOT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 45.72 -22.86 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
-			(symbol "SolderJumper_2_Bridged_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "A"
+			(symbol "LMR36506R5RPER_1_1_1"
+				(pin input line
+					(at 0 -17.78 0)
+					(length 5.08)
+					(name "RT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1277,17 +1346,71 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "B"
+				(pin input line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "EN_UVLO"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "2"
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 45.72 -7.62 180)
+					(length 5.08)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -12.7 0)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 45.72 -17.78 180)
+					(length 5.08)
+					(name "VOUT_BIAS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1535,318 +1658,6 @@
 						)
 					)
 					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "TLV76733DGNR_1"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U3"
-				(at 20.32 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "TLV76733DGNR"
-				(at 20.32 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "VSSOP8_DGN_TEX"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/tlv767"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TLV76733DGNR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "VSSOP8_DGN_TEX VSSOP8_DGN_TEX-M VSSOP8_DGN_TEX-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TLV76733DGNR_1_0_1"
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 -15.24)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -15.24) (xy 33.02 -15.24)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 33.02 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 33.02 -15.24) (xy 33.02 5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin output line
-					(at 0 0 0)
-					(length 7.62)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -2.54 0)
-					(length 7.62)
-					(name "SNS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 0 -7.62 0)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 40.64 -7.62 180)
-					(length 7.62)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 40.64 -5.08 180)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 40.64 -2.54 180)
-					(length 7.62)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 40.64 0 180)
-					(length 7.62)
-					(name "EPAD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "EPAD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TLV76733DGNR_1_1_1"
-				(pin power_out line
-					(at 40.64 -10.16 180)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2123,6 +1934,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -2238,7 +2188,122 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "symbols:LMR36506R5RPER"
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "symbols:TLV76733DRVT"
 			(pin_names
 				(offset 0.254)
 			)
@@ -2247,8 +2312,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U5"
-				(at 22.86 10.16 0)
+			(property "Reference" "U7"
+				(at 21.59 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2257,8 +2322,8 @@
 					)
 				)
 			)
-			(property "Value" "LMR36506R5RPER"
-				(at 22.86 7.62 0)
+			(property "Value" "TLV76733DRVT"
+				(at 21.59 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2267,7 +2332,7 @@
 					)
 				)
 			)
-			(property "Footprint" "RPE0009A-MFG"
+			(property "Footprint" "Library:DRV0006A-MFG"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2279,7 +2344,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/lmr36506"
+			(property "Datasheet" "https://www.ti.com/lit/gpn/tlv767"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2312,7 +2377,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "LMR36506R5RPER"
+			(property "ki_keywords" "TLV76733DRVT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2323,7 +2388,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "RPE0009A-MFG"
+			(property "ki_fp_filters" "DRV0006A-IPC_A DRV0006A-IPC_B DRV0006A-IPC_C DRV0006A-MFG"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2334,10 +2399,10 @@
 					)
 				)
 			)
-			(symbol "LMR36506R5RPER_0_1"
+			(symbol "TLV76733DRVT_0_1"
 				(polyline
 					(pts
-						(xy 5.08 5.08) (xy 5.08 -25.4)
+						(xy 5.08 5.08) (xy 5.08 -17.78)
 					)
 					(stroke
 						(width 0.2032)
@@ -2349,7 +2414,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 -25.4) (xy 40.64 -25.4)
+						(xy 5.08 -17.78) (xy 38.1 -17.78)
 					)
 					(stroke
 						(width 0.2032)
@@ -2361,7 +2426,7 @@
 				)
 				(polyline
 					(pts
-						(xy 40.64 5.08) (xy 5.08 5.08)
+						(xy 38.1 5.08) (xy 5.08 5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -2373,7 +2438,7 @@
 				)
 				(polyline
 					(pts
-						(xy 40.64 -25.4) (xy 40.64 5.08)
+						(xy 38.1 -17.78) (xy 38.1 5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -2383,10 +2448,10 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
-					(at 0 -17.78 0)
+				(pin output line
+					(at 43.18 0 180)
 					(length 5.08)
-					(name "RT"
+					(name "OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2401,10 +2466,10 @@
 						)
 					)
 				)
-				(pin open_collector line
-					(at 45.72 3.81 180)
+				(pin input line
+					(at 43.18 -2.54 180)
 					(length 5.08)
-					(name "PGOOD"
+					(name "SNS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2419,10 +2484,10 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 0 -7.62 0)
+				(pin power_in line
+					(at 43.18 -12.7 180)
 					(length 5.08)
-					(name "EN_UVLO"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2437,10 +2502,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 0 0)
+				(pin input line
+					(at 0 -7.62 0)
 					(length 5.08)
-					(name "VIN"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2455,10 +2520,10 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 45.72 -7.62 180)
+				(pin power_in line
+					(at 43.18 -15.24 180)
 					(length 5.08)
-					(name "SW"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2473,10 +2538,10 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 45.72 0 180)
+				(pin power_in line
+					(at 0 0 0)
 					(length 5.08)
-					(name "BOOT"
+					(name "IN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2491,10 +2556,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -12.7 0)
+				(pin unspecified line
+					(at 43.18 -10.16 180)
 					(length 5.08)
-					(name "VCC"
+					(name "Thermal_Pad"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2502,44 +2567,6 @@
 						)
 					)
 					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 45.72 -22.86 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "LMR36506R5RPER_1_1"
-				(pin unspecified line
-					(at 45.72 -17.78 180)
-					(length 5.08)
-					(name "FB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2608,7 +2635,7 @@
 	)
 	(text "Dimensionnement thermique : \nPLDO = (Vin-Vout)*Iout\nPLDO = (5-3.3)*Iout=1.7Iout\ndT = RjA * PLDO\ndT = 60.1 *1.7 *Iout\ndT = 102.17*Iout"
 		(exclude_from_sim no)
-		(at 139.7 173.99 0)
+		(at 143.51 173.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2636,10 +2663,22 @@
 		(uuid "0b7b99ca-900e-4aff-bcbe-73dd38390297")
 	)
 	(junction
-		(at 86.36 175.26)
+		(at 48.26 27.94)
 		(diameter 0)
-		(color 0 0 0 1)
-		(uuid "16f67130-4b4e-49ef-b71e-9a4eb48b4b37")
+		(color 0 0 0 0)
+		(uuid "1c10a99e-cfbf-40b5-aab0-2d01547f1496")
+	)
+	(junction
+		(at 113.03 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d5a9b5e-21d5-47a8-9eb3-fa99eae42fe2")
+	)
+	(junction
+		(at 152.4 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22d62113-9649-478b-8b40-69236321c745")
 	)
 	(junction
 		(at 189.23 35.56)
@@ -2654,7 +2693,7 @@
 		(uuid "26c53f80-923c-4c7f-88fb-2be9aee67445")
 	)
 	(junction
-		(at 115.57 153.67)
+		(at 119.38 153.67)
 		(diameter 0)
 		(color 132 132 0 1)
 		(uuid "290be27e-ae1e-4203-a3e0-867a6670e7a9")
@@ -2702,16 +2741,28 @@
 		(uuid "4a4dc856-6a71-4ac5-93eb-443d4abd45e3")
 	)
 	(junction
-		(at 115.57 156.21)
+		(at 119.38 156.21)
 		(diameter 0)
 		(color 132 132 0 1)
 		(uuid "4c7308a1-0989-4682-bc60-9933e4a6470d")
+	)
+	(junction
+		(at 113.03 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4faf9dc8-c2a4-4bed-8563-81293496fe09")
 	)
 	(junction
 		(at 73.66 130.81)
 		(diameter 0)
 		(color 0 0 0 1)
 		(uuid "581dbe47-6786-4664-a84d-c6dc71d0698c")
+	)
+	(junction
+		(at 142.24 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c905ff4-0846-418d-9342-853f8904b606")
 	)
 	(junction
 		(at 142.24 35.56)
@@ -2756,7 +2807,7 @@
 		(uuid "6bc89e09-403e-4747-a40c-0b9fc9a319e3")
 	)
 	(junction
-		(at 180.34 35.56)
+		(at 185.42 35.56)
 		(diameter 0)
 		(color 255 0 0 1)
 		(uuid "76598910-68a1-4f67-95be-c345d761d0af")
@@ -2798,12 +2849,6 @@
 		(uuid "96daa25f-6302-4b17-9f94-f92ee38dbd3e")
 	)
 	(junction
-		(at 271.78 40.64)
-		(diameter 0)
-		(color 255 0 0 1)
-		(uuid "ab319795-c4b8-4411-a554-b6365673fc3f")
-	)
-	(junction
 		(at 43.18 27.94)
 		(diameter 0)
 		(color 194 0 194 1)
@@ -2828,6 +2873,12 @@
 		(uuid "b67af999-4159-4fb7-b660-c39647a284cb")
 	)
 	(junction
+		(at 260.35 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be1028e2-8f71-43cf-9b38-9d63a79627ba")
+	)
+	(junction
 		(at 129.54 102.87)
 		(diameter 0)
 		(color 255 153 0 1)
@@ -2838,6 +2889,12 @@
 		(diameter 0)
 		(color 255 0 0 1)
 		(uuid "c396b61c-07dc-4cb0-af52-d45fadb2dddd")
+	)
+	(junction
+		(at 132.08 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8366377-7979-4f46-a415-24a74afcf6c0")
 	)
 	(junction
 		(at 243.84 40.64)
@@ -2870,13 +2927,13 @@
 		(uuid "d585630b-f64a-4703-b1e4-7b48a6eab376")
 	)
 	(junction
-		(at 77.47 102.87)
+		(at 274.32 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d5c4b26c-0f0e-4c47-bc16-cf65bf778b7a")
+		(uuid "dd2d7014-ba26-4026-9023-5e888a5f7555")
 	)
 	(junction
-		(at 137.16 153.67)
+		(at 140.97 153.67)
 		(diameter 0)
 		(color 132 132 0 1)
 		(uuid "e7d35066-76d7-499c-83a8-fd29a98f11b0")
@@ -2922,18 +2979,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 35.56) (xy 180.34 35.56)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "027b8a64-5b98-4106-93b3-9a9740368289")
-	)
-	(wire
-		(pts
-			(xy 115.57 153.67) (xy 115.57 156.21)
+			(xy 119.38 153.67) (xy 119.38 156.21)
 		)
 		(stroke
 			(width 0.3556)
@@ -2955,7 +3001,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 102.87) (xy 149.86 102.87)
+			(xy 154.94 102.87) (xy 152.4 102.87)
 		)
 		(stroke
 			(width 0.3556)
@@ -2998,7 +3044,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 161.29) (xy 66.04 161.29)
+			(xy 59.69 161.29) (xy 67.31 161.29)
 		)
 		(stroke
 			(width 0.3556)
@@ -3006,6 +3052,17 @@
 			(color 255 0 0 1)
 		)
 		(uuid "0fc8fda2-a4e1-44b6-adb6-d0aee228d25e")
+	)
+	(wire
+		(pts
+			(xy 48.26 27.94) (xy 59.69 27.94)
+		)
+		(stroke
+			(width 0.3556)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "100c7918-392c-4541-8267-5f2d8fabd5d7")
 	)
 	(wire
 		(pts
@@ -3042,18 +3099,18 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 40.64) (xy 281.94 40.64)
+			(xy 152.4 102.87) (xy 149.86 102.87)
 		)
 		(stroke
 			(width 0.3556)
 			(type default)
-			(color 255 0 0 1)
+			(color 255 153 0 1)
 		)
-		(uuid "1b211413-4a32-4bf8-a783-5aa51485fb58")
+		(uuid "1c920145-9b52-4af5-8b3e-75b768a31e34")
 	)
 	(wire
 		(pts
-			(xy 243.84 40.64) (xy 254 40.64)
+			(xy 243.84 40.64) (xy 260.35 40.64)
 		)
 		(stroke
 			(width 0.3556)
@@ -3086,6 +3143,17 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 166.37) (xy 113.03 168.91)
+		)
+		(stroke
+			(width 0.3556)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "2205ae30-8f26-4c6f-b6cb-e0f3f6e54487")
+	)
+	(wire
+		(pts
 			(xy 162.56 49.53) (xy 162.56 54.61)
 		)
 		(stroke
@@ -3107,18 +3175,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 40.64) (xy 271.78 40.64)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "29215939-e45c-4ec6-9376-b8e3548952ba")
-	)
-	(wire
-		(pts
-			(xy 115.57 160.02) (xy 115.57 156.21)
+			(xy 119.38 160.02) (xy 119.38 156.21)
 		)
 		(stroke
 			(width 0.3556)
@@ -3162,18 +3219,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 153.67) (xy 148.59 153.67)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 132 132 0 1)
-		)
-		(uuid "2fef2348-f528-4cc9-94ef-bbe8723bd9f3")
-	)
-	(wire
-		(pts
-			(xy 115.57 153.67) (xy 119.38 153.67)
+			(xy 119.38 153.67) (xy 132.08 153.67)
 		)
 		(stroke
 			(width 0.3556)
@@ -3217,7 +3263,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 167.64) (xy 115.57 172.72)
+			(xy 119.38 167.64) (xy 119.38 172.72)
 		)
 		(stroke
 			(width 0.3556)
@@ -3238,7 +3284,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 24.13) (xy 161.29 24.13)
+			(xy 154.94 25.4) (xy 161.29 25.4)
 		)
 		(stroke
 			(width 0.3556)
@@ -3271,14 +3317,13 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 102.87) (xy 144.78 102.87)
+			(xy 110.49 166.37) (xy 113.03 166.37)
 		)
 		(stroke
-			(width 0.3556)
+			(width 0)
 			(type default)
-			(color 255 153 0 1)
 		)
-		(uuid "5071b4d0-5840-4567-93b3-2ed8190eaedb")
+		(uuid "50de96c6-3737-4715-873b-c528f15507af")
 	)
 	(wire
 		(pts
@@ -3293,7 +3338,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 27.94) (xy 27.94 27.94)
+			(xy 17.78 27.94) (xy 27.94 27.94)
 		)
 		(stroke
 			(width 0.3556)
@@ -3337,7 +3382,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 161.29) (xy 59.69 156.21)
+			(xy 59.69 161.29) (xy 59.69 153.67)
 		)
 		(stroke
 			(width 0.3556)
@@ -3366,17 +3411,6 @@
 			(type default)
 		)
 		(uuid "5eabf8b9-274f-4fb8-a964-73a4cd8eaaca")
-	)
-	(wire
-		(pts
-			(xy 86.36 175.26) (xy 109.22 175.26)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(uuid "60b2306c-a596-4592-9b00-0da256958d40")
 	)
 	(wire
 		(pts
@@ -3434,7 +3468,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 102.87) (xy 134.62 102.87)
+			(xy 125.73 102.87) (xy 142.24 102.87)
 		)
 		(stroke
 			(width 0.3556)
@@ -3456,7 +3490,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 102.87) (xy 77.47 102.87)
+			(xy 73.66 102.87) (xy 80.01 102.87)
 		)
 		(stroke
 			(width 0.3556)
@@ -3464,17 +3498,6 @@
 			(color 255 0 0 1)
 		)
 		(uuid "6c76852c-7d13-4e00-a445-351d8920697d")
-	)
-	(wire
-		(pts
-			(xy 66.04 175.26) (xy 86.36 175.26)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(uuid "75610eb9-5667-4053-b146-0b0d768e8d44")
 	)
 	(wire
 		(pts
@@ -3486,6 +3509,17 @@
 			(color 255 0 0 1)
 		)
 		(uuid "762730f9-8edf-44b5-973b-8ca27eb40867")
+	)
+	(wire
+		(pts
+			(xy 260.35 40.64) (xy 274.32 40.64)
+		)
+		(stroke
+			(width 0.3556)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "775c3a55-7561-427b-a28f-8383b9dfd64e")
 	)
 	(wire
 		(pts
@@ -3552,6 +3586,17 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 35.56) (xy 217.17 35.56)
+		)
+		(stroke
+			(width 0.3556)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "85887b2a-7735-4a0c-a5d5-2c4359eca5a8")
+	)
+	(wire
+		(pts
 			(xy 177.8 35.56) (xy 177.8 41.91)
 		)
 		(stroke
@@ -3560,17 +3605,6 @@
 			(color 255 0 0 1)
 		)
 		(uuid "8620f592-f675-4461-a35f-8e93a8007ece")
-	)
-	(wire
-		(pts
-			(xy 66.04 153.67) (xy 62.23 153.67)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(uuid "88905ea5-4a42-42cb-9c7c-49f19f27ba4a")
 	)
 	(wire
 		(pts
@@ -3607,14 +3641,14 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 40.64) (xy 271.78 27.94)
+			(xy 132.08 153.67) (xy 152.4 153.67)
 		)
 		(stroke
 			(width 0.3556)
 			(type default)
-			(color 255 0 0 1)
+			(color 132 132 0 1)
 		)
-		(uuid "8cb2a775-601f-47b2-8e35-cbb50983dc58")
+		(uuid "9912f4a1-c0de-406b-899f-f9589ba8ef89")
 	)
 	(wire
 		(pts
@@ -3661,17 +3695,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 35.56) (xy 217.17 35.56)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "9f1214cc-f450-4296-a50b-82ba54184ebe")
-	)
-	(wire
-		(pts
 			(xy 82.55 35.56) (xy 85.09 35.56)
 		)
 		(stroke
@@ -3705,7 +3728,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 153.67) (xy 115.57 153.67)
+			(xy 110.49 153.67) (xy 119.38 153.67)
 		)
 		(stroke
 			(width 0.3556)
@@ -3726,7 +3749,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 156.21) (xy 66.04 156.21)
+			(xy 59.69 153.67) (xy 67.31 153.67)
 		)
 		(stroke
 			(width 0.3556)
@@ -3734,6 +3757,17 @@
 			(color 255 0 0 1)
 		)
 		(uuid "a7615055-f3f0-4bc8-8115-9313bfc46ed2")
+	)
+	(wire
+		(pts
+			(xy 274.32 40.64) (xy 278.13 40.64)
+		)
+		(stroke
+			(width 0.3556)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "a78c3f2a-ef29-470e-89c5-48d6e2a5a77b")
 	)
 	(wire
 		(pts
@@ -3812,6 +3846,17 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 168.91) (xy 113.03 175.26)
+		)
+		(stroke
+			(width 0.3556)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "b32e1a9f-accc-4f3c-8eef-55c7de305052")
+	)
+	(wire
+		(pts
 			(xy 27.94 27.94) (xy 27.94 34.29)
 		)
 		(stroke
@@ -3887,7 +3932,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 27.94) (xy 59.69 27.94)
+			(xy 43.18 27.94) (xy 48.26 27.94)
 		)
 		(stroke
 			(width 0.3556)
@@ -3939,17 +3984,6 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 27.94) (xy 274.32 27.94)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "c9cdb8e4-0382-493e-ae21-d9b4c9298479")
-	)
-	(wire
-		(pts
 			(xy 80.01 102.87) (xy 80.01 105.41)
 		)
 		(stroke
@@ -3980,17 +4014,6 @@
 			(color 194 0 194 1)
 		)
 		(uuid "ca39351b-0b9f-4905-a0a0-a3b7efd1826f")
-	)
-	(wire
-		(pts
-			(xy 77.47 102.87) (xy 80.01 102.87)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "caebe518-314c-40b2-aa25-b8cf595f0c7b")
 	)
 	(wire
 		(pts
@@ -4049,7 +4072,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 156.21) (xy 106.68 156.21)
+			(xy 119.38 156.21) (xy 110.49 156.21)
 		)
 		(stroke
 			(width 0.3556)
@@ -4057,17 +4080,6 @@
 			(color 132 132 0 1)
 		)
 		(uuid "d239c199-73b1-43f1-bede-40779162a922")
-	)
-	(wire
-		(pts
-			(xy 66.04 175.26) (xy 66.04 163.83)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(uuid "d5459568-14b1-44d2-a5cc-c0c1c49a6a92")
 	)
 	(wire
 		(pts
@@ -4101,7 +4113,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 24.13) (xy 161.29 35.56)
+			(xy 161.29 25.4) (xy 161.29 35.56)
 		)
 		(stroke
 			(width 0.3556)
@@ -4109,6 +4121,17 @@
 			(color 255 0 0 1)
 		)
 		(uuid "d79ff3e7-40c8-4f82-8127-dc1f0048fa08")
+	)
+	(wire
+		(pts
+			(xy 142.24 102.87) (xy 149.86 102.87)
+		)
+		(stroke
+			(width 0.3556)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "d7abcea6-3831-4089-b362-d0611a0e1e96")
 	)
 	(wire
 		(pts
@@ -4178,14 +4201,13 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 147.32) (xy 62.23 153.67)
+			(xy 110.49 168.91) (xy 113.03 168.91)
 		)
 		(stroke
-			(width 0.3556)
+			(width 0)
 			(type default)
-			(color 0 0 0 1)
 		)
-		(uuid "dcabde51-8b40-4a55-aa58-f1c39d869931")
+		(uuid "de5f8e88-8b56-4ba3-a970-ea1330b78cc3")
 	)
 	(wire
 		(pts
@@ -4211,7 +4233,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 161.29) (xy 106.68 161.29)
+			(xy 113.03 163.83) (xy 110.49 163.83)
 		)
 		(stroke
 			(width 0.3556)
@@ -4233,7 +4255,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 175.26) (xy 86.36 180.34)
+			(xy 113.03 163.83) (xy 113.03 166.37)
 		)
 		(stroke
 			(width 0.3556)
@@ -4310,17 +4332,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 175.26) (xy 109.22 161.29)
-		)
-		(stroke
-			(width 0.3556)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(uuid "f580600f-f199-4215-90ed-6b6018f5d082")
-	)
-	(wire
-		(pts
 			(xy 43.18 27.94) (xy 43.18 34.29)
 		)
 		(stroke
@@ -4332,6 +4343,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 25.4) (xy 147.32 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f84c1dc3-5c26-419c-b331-92e8f2ebf86c")
+	)
+	(wire
+		(pts
 			(xy 55.88 120.65) (xy 55.88 130.81)
 		)
 		(stroke
@@ -4340,16 +4361,6 @@
 			(color 0 0 0 1)
 		)
 		(uuid "f97f07d5-8597-4568-91fe-934439f885d5")
-	)
-	(wire
-		(pts
-			(xy 130.81 24.13) (xy 147.32 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbce1bb4-966a-4fc4-9af1-2ab5ea52e7d2")
 	)
 	(wire
 		(pts
@@ -4394,29 +4405,9 @@
 		)
 		(uuid "fe9a64fd-0c7f-42f6-854b-1dbe5f533f13")
 	)
-	(label "+5V_oring"
-		(at 281.94 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a5d0147f-c4ef-4dcc-8499-07481a8bc8dc")
-	)
-	(label "+5V_oring"
-		(at 33.02 143.51 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "aea54c4c-3562-478b-9dcd-4a08aa104e41")
-	)
 	(hierarchical_label "+5V"
 		(shape output)
-		(at 274.32 27.94 0)
+		(at 278.13 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4424,17 +4415,6 @@
 			(justify left)
 		)
 		(uuid "64534056-84f2-4f09-add2-77811ad4f2e5")
-	)
-	(hierarchical_label "+VBAT"
-		(shape input)
-		(at 22.86 27.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "93900b4f-571e-49bf-a2fd-feb9bfa26216")
 	)
 	(hierarchical_label "+3V3"
 		(shape output)
@@ -4460,7 +4440,7 @@
 	)
 	(hierarchical_label "+A3V3"
 		(shape output)
-		(at 148.59 153.67 0)
+		(at 152.4 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4543,6 +4523,94 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 45.72 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 45.72 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 45.72 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 45.72 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 45.72 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 45.72 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 45.72 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 45.72 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e7bad1f5-5926-464c-a477-f277f93e13b3")
 		)
@@ -4570,7 +4638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "103fdab6-5709-47a8-b454-bfe94d3eb85c")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR084"
 			(at 52.07 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4631,7 +4699,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR058")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -4649,7 +4717,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "114c7784-9afc-4756-8ea9-b52a2f30db57")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR091"
 			(at 217.17 17.78 0)
 			(hide yes)
 			(show_name no)
@@ -4710,7 +4778,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR066")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -4727,7 +4795,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "123adf58-91e1-46c4-825b-ce2c5815d2ca")
-		(property "Reference" "C105"
+		(property "Reference" "C83"
 			(at 246.38 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4793,6 +4861,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 251.46 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 251.46 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 251.46 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 251.46 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 251.46 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 251.46 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 251.46 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 251.46 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 251.46 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7e3d12ae-cd31-4b35-9a5c-db791ba3dc7c")
 		)
@@ -4802,7 +4969,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C105")
+					(reference "C83")
 					(unit 1)
 				)
 			)
@@ -4819,7 +4986,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "13ef2d9f-b2e3-4631-91c1-5c499d4f5088")
-		(property "Reference" "C96"
+		(property "Reference" "C74"
 			(at 68.58 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4885,6 +5052,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 76.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 76.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 76.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 76.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 76.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 76.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 76.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 76.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 76.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "26ad36b7-a8b5-4600-9bfb-2e58a8e3be95")
 		)
@@ -4894,7 +5160,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C96")
+					(reference "C74")
 					(unit 1)
 				)
 			)
@@ -4911,7 +5177,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "230b6341-0140-4b1b-a676-66f7dead94e6")
-		(property "Reference" "TP81"
+		(property "Reference" "TP74"
 			(at 274.32 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4966,13 +5232,101 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 266.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 266.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 266.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 266.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 266.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 266.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 266.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 266.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c50dc51a-184e-4d39-be4b-c0d2d36bea6e")
 		)
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "TP81")
+					(reference "TP74")
 					(unit 1)
 				)
 			)
@@ -4980,7 +5334,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 137.16 153.67 180)
+		(at 140.97 153.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4990,8 +5344,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30ca2533-59a3-4c4f-a573-00419daae7f9")
-		(property "Reference" "TP78"
-			(at 139.7 155.7019 0)
+		(property "Reference" "TP71"
+			(at 143.51 155.7019 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5002,7 +5356,7 @@
 			)
 		)
 		(property "Value" "A3.3V LDO out"
-			(at 139.7 158.2419 0)
+			(at 143.51 158.2419 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5012,8 +5366,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 132.08 153.67 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 135.89 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5024,7 +5378,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 153.67 0)
+			(at 135.89 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5035,7 +5389,95 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 137.16 153.67 0)
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 140.97 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5051,7 +5493,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "TP78")
+					(reference "TP71")
 					(unit 1)
 				)
 			)
@@ -5069,7 +5511,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "317383b1-129b-4798-abff-4107776a9477")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR085"
 			(at 81.28 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5130,7 +5572,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR060")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -5210,6 +5652,94 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 148.59 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 148.59 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 148.59 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 148.59 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 148.59 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 148.59 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 148.59 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 148.59 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1dce505-682e-4b77-bf51-6e4f81fc492f")
 		)
@@ -5236,7 +5766,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d82c07b-4d8d-4398-8f16-9d0593584555")
-		(property "Reference" "C95"
+		(property "Reference" "C73"
 			(at 66.04 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5302,6 +5832,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fc2ea050-80dd-433d-8c61-9aaaeb30dd59")
 		)
@@ -5311,7 +5940,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C95")
+					(reference "C73")
 					(unit 1)
 				)
 			)
@@ -5328,7 +5957,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e1b7bec-d80f-4a85-b80a-6e42ca6bb706")
-		(property "Reference" "C99"
+		(property "Reference" "C77"
 			(at 120.65 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5394,6 +6023,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 129.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b791c984-fa78-44e9-9e5f-f524ffd73a6c")
 		)
@@ -5403,7 +6131,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C99")
+					(reference "C77")
 					(unit 1)
 				)
 			)
@@ -5421,7 +6149,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4211086f-16a3-4394-be85-0af59bb0cea5")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR088"
 			(at 144.78 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5482,7 +6210,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR063")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -5500,7 +6228,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54387837-e65b-42ce-b022-06117bdb7b55")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR083"
 			(at 40.64 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -5561,7 +6289,86 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR057")
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 48.26 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "556fb674-b3f1-4efa-b3fb-ec3017c1d115")
+		(property "Reference" "#FLG06"
+			(at 48.26 26.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 48.26 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+			(at 48.26 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 48.26 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b40e86a-e1dd-4055-972f-11d60a5968cf")
+		)
+		(instances
+			(project "PCB"
+				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -5579,7 +6386,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "557d188f-0995-495f-886f-191f79882691")
-		(property "Reference" "TP79"
+		(property "Reference" "TP72"
 			(at 152.4 104.9019 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5634,13 +6441,101 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f90279ce-80ed-4646-979c-49e2a716ad6f")
 		)
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "TP79")
+					(reference "TP72")
 					(unit 1)
 				)
 			)
@@ -5657,7 +6552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "579a218c-991f-4558-a6b6-54ff13ac9230")
-		(property "Reference" "C101"
+		(property "Reference" "C79"
 			(at 156.21 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5723,6 +6618,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 162.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 162.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 162.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 162.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 162.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 162.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 162.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 162.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 162.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0b96a9e2-4db8-4fb8-b710-23d622f7d8fb")
 		)
@@ -5732,7 +6726,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C101")
+					(reference "C79")
 					(unit 1)
 				)
 			)
@@ -5750,7 +6744,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ec598dd-9767-4746-bfaa-31cfa2df3183")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR082"
 			(at 36.83 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -5811,7 +6805,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR056")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -5829,7 +6823,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f8a897d-d96a-45ec-bfd7-a721b440a031")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR089"
 			(at 189.23 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5890,17 +6884,15 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR064")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "TLV76733DGNR_1")
-		(lib_id "TLV76733DGNR:TLV76733DGNR")
-		(at 106.68 153.67 0)
-		(mirror y)
+		(lib_id "power:+5V")
+		(at 33.02 143.51 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5908,53 +6900,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "62bb697d-9189-4691-978c-e804a24e9225")
-		(property "Reference" "U7"
-			(at 86.36 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "TLV76733DRVT"
-			(at 86.36 146.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_ThermalVias"
-			(at 106.68 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv767"
-			(at 106.68 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 106.68 153.67 0)
+		(fields_autoplaced yes)
+		(uuid "6626e3f9-c870-4f85-a59f-9082ced8ef64")
+		(property "Reference" "#PWR081"
+			(at 29.21 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5964,37 +6913,57 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "e05c263e-fc71-42f0-aa22-9d547b89824d")
+		(property "Value" "+5V"
+			(at 36.83 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
-		(pin "EPAD"
-			(uuid "78470e5a-1930-4f41-aad8-6becd209e733")
+		(property "Footprint" ""
+			(at 33.02 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 33.02 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "afa38cc1-e422-4c6d-9a63-76bb737c977d")
-		)
-		(pin "3"
-			(uuid "44047d11-9482-43e0-b6d8-e09b2dffc827")
-		)
-		(pin "4"
-			(uuid "0f7462ec-822f-438d-8301-b31f8d6db0a7")
-		)
-		(pin "5"
-			(uuid "cacb81d3-590a-4ce2-8916-623df65f86a6")
-		)
-		(pin "6"
-			(uuid "d5926cdc-609e-4633-880b-abfa8acba09e")
-		)
-		(pin "7"
-			(uuid "a5ab04c3-a436-4ff3-b44c-fa913fca7979")
-		)
-		(pin "8"
-			(uuid "56d42014-22ea-4b70-b7c5-638174c4b917")
+			(uuid "87c5c7d5-a8f7-408f-8cc0-eb191cb85635")
 		)
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "U7")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -6012,7 +6981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66f513c5-c3fd-463d-965c-d59604bf5356")
-		(property "Reference" "C97"
+		(property "Reference" "C75"
 			(at 77.47 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6078,6 +7047,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 81.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 81.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 81.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 81.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 81.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 81.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 81.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 81.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 81.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8284289d-cf82-4c5e-aa22-4af62be75859")
 		)
@@ -6087,7 +7155,111 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C97")
+					(reference "C75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "LMR36506R5RPER_1")
+		(lib_id "symbols:LMR36506R5RPER")
+		(at 85.09 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67a1a30d-2fc0-44e1-8c4d-6e1b6913f5f9")
+		(property "Reference" "U6"
+			(at 107.95 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "LMR36506R5RPER"
+			(at 107.95 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Library:CONV_LMR36503MSC5RPERQ1"
+			(at 85.09 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/lmr36506"
+			(at 85.09 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 85.09 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "9bf58cf9-6d4b-47bd-95f4-ea36e8452d36")
+		)
+		(pin "5"
+			(uuid "7199e8a2-ae7a-4f9a-b6d8-7c1af8dee53e")
+		)
+		(pin "9"
+			(uuid "95fed22d-dbbc-4f9f-9c8a-2aacc7b2634d")
+		)
+		(pin "7"
+			(uuid "93a4bd7c-8552-4880-9834-579d42235da0")
+		)
+		(pin "1"
+			(uuid "d02dad80-d7c6-4450-9b12-4ebf8792b067")
+		)
+		(pin "4"
+			(uuid "29a03b40-cfc0-44c6-8162-ab3808af04ae")
+		)
+		(pin "8"
+			(uuid "640debc9-65c1-4d0d-b413-b336d99ed474")
+		)
+		(pin "3"
+			(uuid "bba50074-29c0-4591-9dc9-0064289cfe8b")
+		)
+		(pin "2"
+			(uuid "97b27b0c-17f8-4be2-85f0-86eb8c80e680")
+		)
+		(instances
+			(project "PCB"
+				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -6105,7 +7277,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69f69f89-b691-4f59-901f-6160f5dc9cf9")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR093"
 			(at 251.46 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6166,7 +7338,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR068")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -6183,7 +7355,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6bff4794-7490-4de2-8756-260ced402319")
-		(property "Reference" "C91"
+		(property "Reference" "C69"
 			(at 33.02 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6249,6 +7421,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 40.64 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 40.64 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 40.64 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 40.64 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 40.64 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 40.64 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 40.64 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 40.64 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 40.64 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0ef805a8-8631-42e8-a10b-8661be75293d")
 		)
@@ -6258,7 +7529,173 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C91")
+					(reference "C69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 260.35 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78557487-8fd9-4f71-b349-120ffd635349")
+		(property "Reference" "TP78"
+			(at 252.73 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "oring"
+			(at 252.73 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 265.43 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0406a25-3e94-48d2-b565-5085a6e0f160")
+		)
+		(instances
+			(project "PCB"
+				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
+					(reference "TP78")
 					(unit 1)
 				)
 			)
@@ -6338,6 +7775,94 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 34.29 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 34.29 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 34.29 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 34.29 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 34.29 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 34.29 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 34.29 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 34.29 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "84dca33f-c0bd-4972-b490-3397ea9a2b82")
 		)
@@ -6365,7 +7890,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b05c4cb-458b-4aa5-af5d-87587f592e62")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR090"
 			(at 213.36 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6426,7 +7951,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR065")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -6497,6 +8022,94 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 228.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 228.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 228.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 228.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 228.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 228.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 228.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 228.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "24241d62-ce12-40a1-ae25-b3cbce949182")
 		)
@@ -6531,8 +8144,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 77.47 102.87 0)
+		(lib_id "power:PWR_FLAG")
+		(at 142.24 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6540,31 +8153,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "81475504-5af7-4d59-a9a9-163775b88835")
-		(property "Reference" "TP77"
-			(at 69.85 97.79 0)
+		(fields_autoplaced yes)
+		(uuid "813c5b26-0e76-4cec-94ff-60ea08518fee")
+		(property "Reference" "#FLG03"
+			(at 142.24 100.965 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "5V buck in"
-			(at 66.04 100.33 0)
+		(property "Value" "PWR_FLAG"
+			(at 142.24 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 82.55 102.87 0)
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+			(at 142.24 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6575,7 +8188,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 102.87 0)
+			(at 142.24 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6585,8 +8198,8 @@
 				)
 			)
 		)
-		(property "Description" "test point"
-			(at 77.47 102.87 0)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 142.24 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6597,12 +8210,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8bfc9655-e36d-4bf1-8779-596a4d85d0d4")
+			(uuid "48555cbd-7bad-4ce0-a0db-ad709eb222d4")
 		)
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "TP77")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -6619,7 +8232,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d4d7216-1590-45db-982f-0fef68e91dc2")
-		(property "Reference" "C93"
+		(property "Reference" "C71"
 			(at 48.26 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6685,6 +8298,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 55.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 55.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 55.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 55.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 55.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 55.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 55.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 55.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 55.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e9a1651b-135c-466f-88d5-5b4c10634ccc")
 		)
@@ -6694,87 +8406,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C93")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 259.08 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8f98bae3-7805-4b5d-af23-2572c4e6d7fd")
-		(property "Reference" "JP3"
-			(at 259.08 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SolderJumper_2_Bridged"
-			(at 259.08 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm"
-			(at 259.08 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 259.08 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cc3cca21-0fc8-4a91-bc32-acd821bc7ee2")
-		)
-		(pin "2"
-			(uuid "776385a9-49ac-4d06-9377-a41d41667796")
-		)
-		(instances
-			(project "PCB"
-				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "JP3")
+					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -6791,7 +8423,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "905d7f8e-6665-486d-bfc9-456e7063e904")
-		(property "Reference" "R53"
+		(property "Reference" "R45"
 			(at 194.31 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6855,6 +8487,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 189.23 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 189.23 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 189.23 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 189.23 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 189.23 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 189.23 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 189.23 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 189.23 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 189.23 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "544e9a0d-34f7-4e8a-9a45-1fded46e8c3d")
 		)
@@ -6864,110 +8595,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "R53")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbols:LMR36506R5RPER")
-		(at 85.09 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "93ad27d7-1621-40be-acaf-98cabf92563c")
-		(property "Reference" "U5"
-			(at 107.95 17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "LMR36506R5RPER"
-			(at 107.95 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Library:RPE0009A-MFG"
-			(at 85.09 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/lmr36506"
-			(at 85.09 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 85.09 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "651b11c8-c853-4d21-94e5-d9f11dfd72ee")
-		)
-		(pin "4"
-			(uuid "95a9f8e7-1b71-495f-a370-c01e74c32490")
-		)
-		(pin "3"
-			(uuid "07636e49-aee6-4bed-be61-64b6fd86a619")
-		)
-		(pin "2"
-			(uuid "76209e2d-07e8-4715-8e55-d95b5efecd50")
-		)
-		(pin "8"
-			(uuid "7cd66dfa-7fef-481a-89e5-42f0f248a8a5")
-		)
-		(pin "1"
-			(uuid "b0dd9ce6-28c1-4c5e-8fa7-5f5ae8971161")
-		)
-		(pin "9"
-			(uuid "47c1960f-12ae-4dd2-ba66-87db69292364")
-		)
-		(pin "6"
-			(uuid "b91ccc79-2383-4139-bf5f-7e670bc405d0")
-		)
-		(pin "7"
-			(uuid "aab9af36-6a3f-4884-bdb2-e70b498521ed")
-		)
-		(instances
-			(project "PCB"
-				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "U5")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -6984,7 +8612,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "988bda84-89bd-4ae0-a582-e789565946d2")
-		(property "Reference" "C89"
+		(property "Reference" "C67"
 			(at 20.32 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7050,6 +8678,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3798ed6e-e894-4406-9d91-fd972e933a2f")
 		)
@@ -7059,7 +8786,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C89")
+					(reference "C67")
 					(unit 1)
 				)
 			)
@@ -7067,7 +8794,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 180.34 35.56 0)
+		(at 185.42 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7077,8 +8804,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c2f694a-fd20-45b2-802f-211c2aec3e7a")
-		(property "Reference" "TP80"
-			(at 182.88 30.9879 0)
+		(property "Reference" "TP73"
+			(at 187.96 29.7179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7089,7 +8816,7 @@
 			)
 		)
 		(property "Value" "5V buck"
-			(at 182.88 33.5279 0)
+			(at 187.96 32.2579 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7100,7 +8827,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 185.42 35.56 0)
+			(at 187.96 34.7979 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7108,10 +8835,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 35.56 0)
+			(at 190.5 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7122,7 +8850,95 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 180.34 35.56 0)
+			(at 185.42 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 185.42 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 185.42 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 185.42 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 185.42 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 185.42 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 185.42 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 185.42 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 185.42 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7138,7 +8954,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "TP80")
+					(reference "TP73")
 					(unit 1)
 				)
 			)
@@ -7155,7 +8971,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3a7fda3-03c6-4c81-aea8-c82b84f8affe")
-		(property "Reference" "C102"
+		(property "Reference" "C80"
 			(at 168.91 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7221,6 +9037,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 177.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 177.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 177.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 177.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 177.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 177.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 177.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 177.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 177.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c5ba6a00-2b01-436c-a316-bec0ff07854c")
 		)
@@ -7230,7 +9145,85 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C102")
+					(reference "C80")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 132.08 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7fcaccc-b742-4220-b76c-5b126835e6d4")
+		(property "Reference" "#FLG04"
+			(at 132.08 151.765 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 132.08 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+			(at 132.08 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 132.08 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3fed5214-b2f4-4bf5-9a82-11e829b5f80f")
+		)
+		(instances
+			(project "PCB"
+				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -7247,7 +9240,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8f3b321-88c0-4f1c-b596-7e9414213b73")
-		(property "Reference" "C103"
+		(property "Reference" "C81"
 			(at 207.01 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,6 +9306,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3bafc230-a33b-45f6-aa79-4c49fcb40024")
 		)
@@ -7322,7 +9414,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C103")
+					(reference "C81")
 					(unit 1)
 				)
 			)
@@ -7339,7 +9431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9766bf6-a9bb-4f41-bac6-18f650614e79")
-		(property "Reference" "C100"
+		(property "Reference" "C78"
 			(at 134.62 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7405,6 +9497,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 137.16 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 137.16 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 137.16 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 137.16 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 137.16 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 137.16 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 137.16 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 137.16 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 137.16 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "33001ecd-bd47-4617-94fd-9bee2d9f6e5a")
 		)
@@ -7414,7 +9605,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C100")
+					(reference "C78")
 					(unit 1)
 				)
 			)
@@ -7431,7 +9622,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab8277d7-464c-40a7-87bc-5b7309ab2e23")
-		(property "Reference" "C90"
+		(property "Reference" "C68"
 			(at 29.21 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7497,6 +9688,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 36.83 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 36.83 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 36.83 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 36.83 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 36.83 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 36.83 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 36.83 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 36.83 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 36.83 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7edea398-d656-46ae-bce8-1ffb6c4e1c61")
 		)
@@ -7506,15 +9796,15 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C90")
+					(reference "C68")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 115.57 172.72 0)
+		(lib_id "Connector:TestPoint")
+		(at 152.4 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7523,31 +9813,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b97b7087-a1f6-4360-be52-f73aa83a5dea")
-		(property "Reference" "#PWR062"
-			(at 115.57 179.07 0)
-			(hide yes)
+		(uuid "ad71925a-2917-4dd3-b867-a4dd48e5f721")
+		(property "Reference" "TP80"
+			(at 154.94 98.2979 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 115.57 177.8 0)
-			(hide yes)
+		(property "Value" "3V3 buck out"
+			(at 154.94 100.8379 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 115.57 172.72 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 157.48 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7558,7 +9848,252 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 172.72 0)
+			(at 157.48 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 152.4 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 152.4 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 152.4 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 152.4 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 152.4 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 152.4 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 152.4 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 152.4 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 152.4 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f22d7dff-7357-487b-8b52-f8a004905dc4")
+		)
+		(instances
+			(project "PCB"
+				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
+					(reference "TP80")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 17.78 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b2b1a880-43e5-4ab6-8c9a-5cc52223ac00")
+		(property "Reference" "#PWR080"
+			(at 17.78 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBAT"
+			(at 19.05 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 17.78 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+VBAT\""
+			(at 17.78 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1db3e05e-4fdc-4099-9001-07dbacfd3550")
+		)
+		(instances
+			(project "PCB"
+				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b97b7087-a1f6-4360-be52-f73aa83a5dea")
+		(property "Reference" "#PWR087"
+			(at 119.38 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7569,7 +10104,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 115.57 172.72 0)
+			(at 119.38 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7585,26 +10120,71 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR062")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 124.46 153.67 0)
+		(lib_id "symbols:TLV76733DRVT")
+		(at 67.31 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ba7b4667-3a40-4224-a747-5b639221b6fc")
-		(property "Reference" "JP1"
-			(at 124.46 147.32 0)
+		(uuid "be8b6b84-5cf5-4e10-b868-90bf12c5f5a6")
+		(property "Reference" "U5"
+			(at 88.9 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TLV76733DRVT"
+			(at 88.9 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Library:DRV0006A-MFG"
+			(at 67.31 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv767"
+			(at 67.31 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 67.31 153.67 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7613,18 +10193,71 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Bridged"
-			(at 124.46 149.86 0)
+		(pin "7"
+			(uuid "f05fcab7-4e04-42ce-a2ec-1d1339be7367")
+		)
+		(pin "5"
+			(uuid "c5b04f93-55e2-4b32-97f2-5deafd8d00af")
+		)
+		(pin "6"
+			(uuid "3374426b-98b7-47bb-8bde-2716cf84a2c8")
+		)
+		(pin "4"
+			(uuid "6ea6acbf-864f-4dd4-a1ef-1d14f03b6f72")
+		)
+		(pin "3"
+			(uuid "925878b9-5a2c-4db0-9ddc-74a43930c91a")
+		)
+		(pin "2"
+			(uuid "a01525a9-6a99-411a-93f8-c0a234ab003e")
+		)
+		(pin "1"
+			(uuid "3519a92d-f7f0-42b3-af88-7e0b50674e12")
+		)
+		(instances
+			(project "PCB"
+				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 274.32 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c22263cf-9260-46bd-a1f7-8069ec46d7d0")
+		(property "Reference" "TP79"
+			(at 266.7 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm"
-			(at 124.46 153.67 0)
+		(property "Value" "oring"
+			(at 266.7 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 279.4 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7635,7 +10268,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 160.02 0)
+			(at 279.4 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7645,8 +10278,96 @@
 				)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 124.46 158.75 0)
+		(property "Description" "test point"
+			(at 274.32 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 274.32 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 274.32 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 274.32 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 274.32 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 274.32 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 274.32 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 274.32 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 274.32 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7657,15 +10378,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7ced9d9f-cb83-426f-a2fe-b71c8b0b6aa3")
-		)
-		(pin "2"
-			(uuid "9df24214-7d69-4a70-9803-786ac9cad114")
+			(uuid "523df59f-56f4-4764-8927-a389818bb84a")
 		)
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "JP1")
+					(reference "TP79")
 					(unit 1)
 				)
 			)
@@ -7682,7 +10400,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c828e5a0-4a3b-423c-aa7a-f31dc8137625")
-		(property "Reference" "R54"
+		(property "Reference" "R46"
 			(at 243.84 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7746,6 +10464,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 243.84 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 243.84 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 243.84 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 243.84 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 243.84 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 243.84 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 243.84 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 243.84 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d0c84c42-b11c-4e4d-89a9-6010d2a4cb11")
 		)
@@ -7755,86 +10572,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "R54")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 139.7 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c97ad888-1cf0-4b7b-a558-9b1a2bd8ea70")
-		(property "Reference" "JP2"
-			(at 139.7 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SolderJumper_2_Bridged"
-			(at 140.97 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm"
-			(at 139.7 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 139.7 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c02b0213-02dd-4aa5-a18e-b69efc0f8aac")
-		)
-		(pin "2"
-			(uuid "bf260931-10b5-411c-bd56-bc12287e0fdc")
-		)
-		(instances
-			(project "PCB"
-				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "JP2")
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -7851,7 +10589,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6bfbe88-a209-4201-b800-28fc52c82c67")
-		(property "Reference" "C104"
+		(property "Reference" "C82"
 			(at 224.79 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7917,6 +10655,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 217.17 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 217.17 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 217.17 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 217.17 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 217.17 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 217.17 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 217.17 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 217.17 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 217.17 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b51484a2-5a23-4142-8e98-fe7fd6b82985")
 		)
@@ -7926,7 +10763,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C104")
+					(reference "C82")
 					(unit 1)
 				)
 			)
@@ -7934,7 +10771,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 86.36 180.34 0)
+		(at 113.03 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7944,8 +10781,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d773d8a3-9071-4f52-9e6c-7f5a15566a99")
-		(property "Reference" "#PWR061"
-			(at 86.36 186.69 0)
+		(property "Reference" "#PWR086"
+			(at 113.03 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7956,7 +10793,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 86.36 185.42 0)
+			(at 113.03 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7967,7 +10804,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 180.34 0)
+			(at 113.03 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7978,7 +10815,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 180.34 0)
+			(at 113.03 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7989,7 +10826,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 180.34 0)
+			(at 113.03 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8005,7 +10842,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR061")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -8045,7 +10882,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-583-8"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 243.84 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -8089,6 +10926,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 243.84 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 243.84 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 243.84 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 243.84 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 243.84 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 243.84 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 243.84 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 243.84 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 243.84 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c6ea7d5e-f3e4-4500-b6ae-548abd3491bb")
 		)
@@ -8116,7 +11052,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d803ddcf-a6fd-433a-b98b-05aecb858b0c")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR092"
 			(at 228.6 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8177,7 +11113,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR067")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -8237,6 +11173,94 @@
 			)
 		)
 		(property "Description" ""
+			(at 115.57 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 115.57 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 115.57 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 115.57 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 115.57 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 115.57 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 115.57 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 115.57 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8372,6 +11396,94 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 113.03 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 113.03 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 113.03 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 113.03 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 113.03 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 113.03 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 113.03 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 113.03 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1780b74f-b2d8-491b-92ad-2866d2a1cd5e")
 		)
@@ -8389,7 +11501,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 115.57 163.83 0)
+		(at 119.38 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8398,8 +11510,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1842f78-1a9a-423b-b892-82dc558555a8")
-		(property "Reference" "C98"
-			(at 119.38 162.56 0)
+		(property "Reference" "C76"
+			(at 123.19 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8410,7 +11522,7 @@
 			)
 		)
 		(property "Value" "4u7 X7R 16V"
-			(at 119.38 165.1 0)
+			(at 123.19 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8421,7 +11533,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 116.5352 167.64 0)
+			(at 120.3452 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8432,7 +11544,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1C475K125AB"
-			(at 115.57 163.83 0)
+			(at 119.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8443,7 +11555,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 115.57 163.83 0)
+			(at 119.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8454,7 +11566,106 @@
 			)
 		)
 		(property "model" "C2012X7R1C475K125AB"
-			(at 115.57 163.83 0)
+			(at 119.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 119.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 119.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 119.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 119.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 119.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 119.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 119.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 119.38 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 119.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8473,7 +11684,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C98")
+					(reference "C76")
 					(unit 1)
 				)
 			)
@@ -8490,7 +11701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3961ce3-e55a-44fb-bf9d-6e418b28b184")
-		(property "Reference" "C92"
+		(property "Reference" "C70"
 			(at 35.56 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8556,6 +11767,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 43.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 43.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 43.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 43.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 43.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 43.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 43.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 43.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 43.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "827d6404-468a-4390-be1d-491dddef970f")
 		)
@@ -8565,7 +11875,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C92")
+					(reference "C70")
 					(unit 1)
 				)
 			)
@@ -8582,7 +11892,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3ad2d45-59ee-4a62-8e08-61ef32593c71")
-		(property "Reference" "R52"
+		(property "Reference" "R44"
 			(at 194.31 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8646,6 +11956,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4cfc44a4-1497-4250-be88-79a6b7d85199")
 		)
@@ -8655,7 +12064,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "R52")
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -8663,7 +12072,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 151.13 24.13 270)
+		(at 151.13 25.4 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8673,8 +12082,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e50cc490-1ee2-4053-821b-df1fac5fca4c")
-		(property "Reference" "R51"
-			(at 151.13 17.78 90)
+		(property "Reference" "R43"
+			(at 151.13 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8684,7 +12093,7 @@
 			)
 		)
 		(property "Value" "10k 1% 0W1"
-			(at 151.13 20.32 90)
+			(at 151.13 21.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8694,7 +12103,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 151.13 22.352 90)
+			(at 151.13 23.622 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8705,7 +12114,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/products/Resistors/part/RC0603FR-0710KL"
-			(at 151.13 24.13 0)
+			(at 151.13 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8716,7 +12125,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 151.13 24.13 0)
+			(at 151.13 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8727,7 +12136,106 @@
 			)
 		)
 		(property "model" "RC0603FR-0710KL"
-			(at 151.13 24.13 0)
+			(at 151.13 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 151.13 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 151.13 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 151.13 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 151.13 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 151.13 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 151.13 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 151.13 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 151.13 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 151.13 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8746,7 +12254,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "R51")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -8816,6 +12324,94 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 147.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 147.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 147.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 147.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 147.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 147.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 147.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 147.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a5403164-477a-4164-a1f5-b356e5d4b0a6")
 		)
@@ -8826,85 +12422,6 @@
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
 					(reference "NT8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 62.23 147.32 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f8546098-ca44-4a8c-b706-312aa03cb140")
-		(property "Reference" "#PWR059"
-			(at 62.23 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 62.23 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 62.23 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 62.23 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2a73e33f-1074-478c-b028-a018f58b9c0f")
-		)
-		(instances
-			(project "PCB"
-				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -8923,7 +12440,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9892e05-659c-4f3b-a193-69649d932e61")
-		(property "Reference" "U6"
+		(property "Reference" "U7"
 			(at 96.52 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8933,7 +12450,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS62172DSG"
+		(property "Value" "TPS62162DSGR"
 			(at 96.52 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8977,6 +12494,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 96.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 96.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 96.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 96.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 96.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 96.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 96.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 96.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/no_lead"
+			(at 96.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fc1f5374-8266-4d55-8221-4d2c42e7f852")
 		)
@@ -9007,7 +12623,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "U6")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -9024,7 +12640,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe8a68e2-93ee-41fe-a703-cc743fbe998b")
-		(property "Reference" "C94"
+		(property "Reference" "C72"
 			(at 52.07 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9090,6 +12706,105 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "23431424-7ced-45d1-a445-de291f5af0ad")
 		)
@@ -9099,7 +12814,7 @@
 		(instances
 			(project "PCB"
 				(path "/e986f2cc-ac15-4a41-a21b-f53c473bf7ea/d4fa9a37-e70e-4620-8166-bb300250dee9"
-					(reference "C94")
+					(reference "C72")
 					(unit 1)
 				)
 			)
